@@ -1,0 +1,16 @@
+meta {
+  name: Get Configurable Parameters
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://10.83.73.217/sherlock/v1/autosuggest/management/getConfigurableParameters
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
